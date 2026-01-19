@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+
+
+<html>
+    <head>
+        <title>ChicNGlam</title>
+         <link rel="icon" type="image/x-icon" href="">
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="icon" href="logo.ico" type="image/x-icon" />
+       
+    </head>
+
+    <body>
+       <header>
+
+    <input type="checkbox" name="textbox" id="toggler">
+    <!-- <label for="toggler" class="fas fa-bars"></label> -->
+
+    <a href="#" class="logo">
+    <img src="Images/Logonav.png" alt="logo navbar" width="300px" >
+        
+        
+        
+        <!-- flower<span>.</span></a> -->
+
+    <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#event"> events</a> 
+        <a href="#contact">contact</a>
+        <button id="theme-button">Toggle Dark Mode</button>
+        <button id="reduce-motion-button">Reduce Motion</button>
+
+    </nav>
+
+
+</header>
+<!--header section ending-->
+
+<!-- home section starts-->
+
+<section class="home" id="home">
+    <div class="content">
+        <h3>Every Pen Tells A Story. What's Yours? </h3>
+        <span> Handmade Gifts That Speak from the Heart </span>
+    <p> </p>    
+    <a href="#" class="btn">shop now</a>
+
+    </div>
+
+
+</section>
+
+<!-- home section ends-->
+
+<!-- about section starts-->
+
+<section class="about" id="about">
+
+    <h1 class=" heading "><span> about </span> us </h1>
+
+    <div class ="row">
+        
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/dvvGyNbS7fE?si=d8JA7zpKOIp5-Qbs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  
+
+  </div>
+
+        <div class="content">
+            <h3>why choose us?</h3>
+            <br>
+            <p>From smooth-writing everyday pens to luxurious limited-edition collections, we craft each piece with attention to detail and a passion for design. Our pens are made for everyone: writers, professionals, students, and anyone who appreciates the simple joy of putting pen to paper.</p>
+            <p>Explore a world where every pen stays perfect, and every moment is forever in writing.</p>
+            <a href="#" class="btn"> learn more</a>
+        </div>
+
+
+
+    </div>
+
+</section>
+
+<!-- about section ends-->
+
+ <section class="event-section" id="event">
+    <h1 class="heading"> <span>Event </span> Schedule</h1>
+
+    <!-- floating decorative diamonds -->
+    <div class="diamonds">
+      <div class="diamond orange"></div>
+      <div class="diamond mint"></div>
+      <div class="diamond purple"></div>
+      <div class="diamond yellow"></div>
+     <div class="diamond pink"></div>
+     <div class="diamond teal"></div>
+    <div class="diamond green"></div>
+    <div class="diamond gold"></div>
+    </div>
+
+    <div class="schedule-container">
+      <div class="schedule-card">
+        <img src="Images/keychains.png" alt=" Keychain Briefing" class="keychain" height="300px" width="250
+    px"/>
+        <h2>Friday Night – Keychain Briefing</h2>
+        <p>
+        Design your own custom keychains and learn the art of fine craftsmanship in this hands-on session.
+        </p>
+      </div>
+
+      <div class="schedule-card">
+        <img src="Images/pens.png" alt="Pen Marathon" class="icon" />
+        <h2>Saturday – Story Marathon</h2>
+        <p>
+          Share your best short story or poem for a chance to win an exclusive pen from our premium collection.
+        </p>
+      </div>
+
+      <div class="schedule-card">
+        <img src="Images/frogset.png.jpeg" alt="Final Presentations" class="icon" />
+        <h2>Sunday – Gather Meet Up</h2>
+        <p>
+         isit our pop-up shop to explore new pens, enjoy special discounts, and find perfect holiday gifts.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+
+<!-- icon section ends-->
+
+<!-- rsvp
+
+Purpose:
+- Section for users to sign up for the event
+- Contains a form for users to input their information, 
+and a list of other users who have signed up
+
+When To Modify:
+- [ ] Project 6 (REQUIRED FEATURE) 
+- [ ] Project 6 (STRETCH FEATURE) 
+- [ ] Any time after
+--> 
+<!-- rsvp
+
+Purpose:
+- Section for users to sign up for the event
+- Contains a form for users to input their information, 
+and a list of other users who have signed up
+
+When To Modify:
+- [ ] Project 6 (REQUIRED FEATURE) 
+- [ ] Project 6 (STRETCH FEATURE) 
+- [ ] Any time after
+--> 
+<div id="rsvp">
+    <h2 class="heading">RSVP</h2>
+
+    <div class="rsvp-container">
+        <div class="rsvp-para">
+            <br>
+        <p>
+        We’re so excited to celebrate this special occasion with you! 🎉  
+        Please confirm your attendance by filling out the RSVP form below.  
+        Let us know who’s coming, where you’re from, and if you have any special requests.
+      </p>
+      <p>
+        Your response helps us make sure everything is perfectly prepared — from the guest list to the final touches.  
+        Can’t wait to see you there!
+      </p>
+        </div>
+        <div class="rsvp-participants">
+            <p>🎟️ DJ from Texas has RSVP'd.</p>
+            <p>🎟️ Amy from New York has RSVP'd.</p>
+            <p>🎟️ Teresa from Montana has RSVP'd.</p>
+             <p id="rsvp-count">⭐ 3 people have RSVP'd to this event!</p>
+        </div>
+    </div>
+
+    <!--- Sign RSVP Form --->
+    <div class="form-container">
+      <form id="rsvp-form" title="rsvp-form">
+  <label for="name">Full Name:</label><br />
+  <input type="text" id="name" name="name" placeholder="Enter your name" required /><br />
+
+   <label for="state">Home State:</label><br />
+  <input type="state" id="state" name="state" placeholder="Enter your homestate" required /><br />
+
+
+  <label for="email">Email Address:</label><br />
+  <input type="email" id="email" name="email" placeholder="Enter your email" required /><br />
+
+ 
+
+  <button id="rsvp-button">Submit RSVP</button>
+</form>
+
+        <!-- Submit button -->
+        
+    </div>      
+</div>
+
+    
+
+<!-- contact section starts-->
+
+<!-- success modal -->
+<div id="success-modal" class="modal">
+    <div class="modal-container">
+        <div class="modal-item">
+            <p id="modal-text">Thanks for RSVPing!</p>
+            <button id="close-modal-button">Close</button>
+        </div>
+        <div class="modal-item">
+            <img id="modal-image" src="Images/pentra.png" alt="modal animation" />
+        </div>
+    </div>
+</div>
+
+
+
+<!-- contact section ends-->
+
+<section class = "footer" id="contact">
+
+    <div class="box-container">
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#event">events</a>
+            <a href="#contact">links</a>
+
+        </div>
+
+        <div class="box">
+            <h3>extra links</h3>
+            <a href="#https://en.wikipedia.org/wiki/Pen">pens history</a>
+            <a href="#https://www.pens.com/us/c/custom-pens"> Customize Pens </a>
+            <a href="#https://www.penheaven.com/">Pen Haven</a>
+
+        </div>
+
+        <div class="box">
+            <h3>locations</h3>
+            <a href="#">India</a>
+            <a href="#">USA</a>
+            <a href="#">Japan</a>
+            <a href="#">France</a>
+
+        </div>
+
+        <div class="box">
+            <h3>contact info</h3>
+            <a href="#">+123-456-7890</a>
+            <a href="#">example@gmail.com</a>
+            <a href="#">mumbai, india - 400104</a>
+            <!-- <img src="cards.png"alt="card" width="200rem"> FOUND U --> 
+
+        </div>
+
+
+<div class="credit"> created by <span> Karilys Muñiz</span> |all rights reserved</div>
+
+
+</section>
+
+<footer class="sticky-footer">
+  <p>Learn More / Email Our Team</p>
+</footer>
+
+
+ <script src="index.js"></script>
+
+    </body>
+</html>

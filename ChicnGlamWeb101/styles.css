@@ -1,0 +1,703 @@
+:root{
+    --orange:#ef8a06;
+}
+
+*{
+    margin:0; padding:0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    text-transform:capitalize;
+    transition: .2s linear;
+
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #0b0b2b; /* dark navy */
+  color: #fff;
+  overflow-x: hidden;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+
+}
+
+section{
+    padding:2rem 9%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 4rem;
+    color:#0cd495; /* white*/
+    padding:1rem;
+    margin:2rem 0;
+    background: rgba(255, 51, 153, .05);
+}
+
+.heading span{
+    color:var(--orange);
+
+
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background:#9f4fab;
+    color:#fff;
+    padding: .9rem 3.5rem; 
+    cursor: pointer;
+    font-size: 1.7rem;
+}
+
+.btn:hover{
+    background:var(--orange)
+}
+
+header{
+    position: fixed; /* image stays in place while scrolling */
+    top: 0; left:0; right:0;
+    background:#020622;
+    padding:2rem 9%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+header .logo{
+    font-size: 3rem;
+    color:#fff1f1;
+    font-weight: bolder;
+
+}
+
+header .logo span{
+    color:var(--orange);
+
+}
+
+header .navbar a{
+    font-size: 2rem;
+    padding:0 1.5rem;
+    color:#fffcfa;
+}
+
+header .navbar a:hover{
+    color:var(--orange);
+}
+
+header .icons a{
+    font-size: 2.5rem;
+    color:#10a58e;
+    margin-left: 1.5rem;
+}
+
+header .icons a:hover{
+    color:var(--orange);
+}
+
+header #toggler{
+    display: none;
+}
+
+header .fa-bars{
+    font-size: 3rem;
+    color:#333;
+    border-radius: .5rem;
+    padding:.5rem 1.5rem;
+    cursor: pointer;
+    border:.1rem solid rgba(0,0,0,.3);
+    display: none;
+
+
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background:url(/Images/bannerchicnglam.png) no-repeat;
+    background-size:cover;
+    background-position: center;
+}
+
+.home .content{
+    max-width: 50rem;
+}
+
+.home .content h3{
+    font-size: 6rem;
+    color:#08ce9c  
+} /*color banner*/
+
+.home .content span{
+    font-size: 3.5rem;
+    color:var(--orange);
+    padding: 1rem 0;
+    line-height: 1.5;
+
+}
+
+.home .content p{
+    font-size: 1.5rem;
+    color:#ecc7c7; /*change color*/
+    padding: 1rem 0;
+    line-height: 1.5;
+    
+}
+/*media queries*/
+@media (max-width: 991px) {
+    html{
+       font-size: 55%;
+    }
+    header{
+        padding:2rem;
+    }
+
+    section{
+        padding:2rem;
+    }
+
+    .home{
+        background-position: left;
+    }
+}
+
+@media (max-width:768px){
+    header .fa-bars{
+        display: block;
+    }
+
+    header .navbar{
+        position:absolute;
+        top:100%; left:0; right:0;
+        background:#eee;
+        border-top: .1rem solid rgba(0,0,0,.1); /* Added missing semicolon */
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+        transition: clip-path 0.3s ease-in-out; /* Smooth transition */
+    }
+
+    header #toggler:checked ~ .navbar{ /* Fixed ID typo */
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); /* Fully reveals navbar */
+    }
+
+    header .navbar a{
+        margin:1.5rem;
+        padding:1.5rem;
+        background:#fff;
+        border:.1rem solid rgba(28, 195, 204, 0.1);
+        display: block;
+    }
+
+    .home .content h3{
+        font-size:5rem;
+    }
+
+    .home .content span{
+        font-size:rem;
+    }
+
+    .icons-container h3{
+        font-size:2.5rem;
+    }
+
+    .icon-container .icons span{
+        font-size: 1.7rem;
+    }
+
+
+}
+
+@media (max-width:450px){
+    html{
+        font-size: 50%;
+    }
+
+    .heading{
+        font-size: 3rem;
+    }
+}
+
+.about{
+    background-color: #020622;
+}
+.about .row{
+    display: flex;
+    align-items: center;
+    gap:2rem;
+    flex-wrap: wrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+    /* background-color: #020622; */
+}
+
+
+
+
+.about .row .content{
+    flex: 1 1 40rem;
+}
+
+.about .row .content h3{
+    font-size:3rem;
+    color:#ef66ca;
+
+}
+
+
+.about .row .content p{
+    font-size: 1.5rem;
+    color:#999;
+    padding: 5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+
+
+}
+
+.event-section {
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+}
+
+.event-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #ff9f4a; /* orange accent */
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+
+
+
+.footer{
+    background-color: #020622;
+}
+
+.footer .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap:1.5rem;
+
+}
+
+.footer .box-container .box{
+    flex: 1 1 25rem;
+}
+
+.footer .box-container .box h3{
+    color:#f48610;
+    font-size: 2.5rem;
+    padding: 1rem 0;
+
+
+}
+
+.footer .box-container .box a{
+    display: block;
+    color:#777;
+    font-size: 1.5rem;
+    padding: 1rem 0;
+
+}
+
+.footer .box-container .box a:hover{
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+.footer .box-container .box img{
+    margin-top: 1rem;
+
+}
+
+.footer .credit{
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    padding-top: 2.5rem;
+    font-size: 2rem;
+    color: #333;
+    border-top: .1rem solid rgba(0,0,0,.1);
+}
+
+.footer .credit span{
+    color:var(--orange);
+    
+}
+
+.event-section {
+  text-align: center;
+  padding: 2rem 9%;
+  position: relative;
+  background-color: #020622;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.event-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ff9f4a;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+.schedule-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  z-index: 2;
+  position: relative;
+}
+
+.schedule-card {
+  background: #2a2253; /* deep purple card */
+  border-radius: 25px;
+  padding: 1.8rem;
+  width: 280px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  color: #fff;
+}
+
+.schedule-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 22px rgba(255, 159, 74, 0.4);
+}
+
+.icon {
+  width: 250px;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+
+.schedule-card h2 {
+  font-size: 2rem;
+  color: #ffbdf0;
+}
+
+.schedule-card p {
+  font-size: 1.4rem;
+  color: #c9f9f3;
+}
+/* Floating diamond decorations */
+.diamonds {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.diamond {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  transform: rotate(45deg);
+  opacity: 0.8;
+  animation: float 6s ease-in-out infinite;
+}
+
+.orange { background-color: #ff9f4a; top: 20%; left: 10%; animation-delay: 0s; }
+.mint { background-color: #8cfdd1; top: 50%; left: 85%; animation-delay: 1s; }
+.purple { background-color: #c88cff; top: 75%; left: 30%; animation-delay: 2s; }
+.yellow { background-color: #ffe873; top: 35%; left: 60%; animation-delay: 3s; }
+
+.pink { 
+  background-color: #ff8cf0; 
+  top: 15%; left: 75%; 
+  animation-delay: 1.5s; 
+}
+
+.teal { 
+  background-color: #6df3e1; 
+  top: 65%; left: 5%; 
+  animation-delay: 2.5s; 
+}
+
+.green { 
+  background-color: #a6ff85; 
+  top: 85%; left: 45%; 
+  animation-delay: 3.2s; 
+}
+
+.gold { 
+  background-color: #ffd26f; 
+  top: 25%; left: 40%; 
+  animation-delay: 4s; 
+}
+
+@keyframes float {
+  0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.8; }
+  50% { transform: rotate(45deg) translateY(-20px); opacity: 1; }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .schedule-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .schedule-card {
+    width: 90%;
+  }
+}
+
+.sticky-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #9f4fab; /* pink background */
+  color: #08ce9c; /* mint green text */
+  text-align: left;
+  padding: 12px 0;
+  font-family: 'Play', sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.sticky-footer p {
+  margin: 0;
+}
+
+/* Dark Mode Styling */
+ .dark-mode {
+  background-color: #70bf99; /* overall background turns black */
+  color: #f6f3f5; /* text color becomes white */
+}
+
+/* Example: Adjust header and footer colors in dark mode */
+.dark-mode header {
+  /* background-color: #d58cb8; darker header */
+  color: #2accb4;
+}
+
+.dark-mode .footer {
+  background-color:#f4f4f4; /* darker footer */
+  color: #ffffff;
+}
+
+/* Example: Make buttons and links adapt for dark mode */
+.dark-mode .btn {
+  background-color: #fff;
+  color: #ff9f4a;
+  
+}
+
+.dark-mode .event-section {
+  background-color: #fff;
+  color: #fff
+}
+
+.dark-mode .about{
+  background-color: #fff;
+}
+
+.dark-mode a {
+  color: #ff9f4a; /* orange links for visibility */
+}
+
+.dark-mode .schedule-card {
+  background-color: #22ca8d; /* darker cards */
+  box-shadow: 0 8px 18px rgba(255, 159, 74, 0.3);
+}
+
+.dark-mode .heading {
+  background: rgba(245, 231, 231, 0.05);
+  color: #ff9f4a;
+}
+
+#theme-button {
+  background: linear-gradient(135deg, #c30bdf, #62045b);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+#theme-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+body.dark-mode #theme-button {
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+} */
+
+/*** RSVP Section ***
+  
+  Purpose:
+  - Add style rules for your website's RSVP form
+
+  When To Modify:
+  - [ ] Project 6 (REQUIRED FEATURE)
+  - [ ] Project 7 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+/* RSVP container */
+.rsvp-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+    padding-bottom: 50px;
+
+    
+}
+
+/* RSVP paragraph section */
+.rsvp-para {
+    width: 55%;
+    padding-right: 10px;
+    font-size: 20px;
+}
+
+/* RSVP participants section */
+.rsvp-participants {
+    width: 45%;
+    padding-right: 10px;
+    font-size: 20px;
+    color: #ef7330
+}
+
+#rsvp-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: large;
+}
+
+#rsvp-form label {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+#rsvp-form input {
+  padding: 5px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+
+#rsvp-button {
+  background-color: #3b2e82;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#rsvp-button:hover {
+  background-color: #2b2163;
+}
+/* Add other rsvp-related selectors here */
+
+/* RSVP Section */
+.error {
+  border-style: solid;
+  border-width: 2px;
+  border-color: rgb(145, 1, 1);
+  background-color: #ffe6e6;
+}
+
+/*** Success Modal ***/
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 2;
+
+  /* Fill entire screen */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+
+  background-color: rgba(0,0,0,0.4);
+
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-container {
+    padding: 50px;
+    width: 55%;
+    background-color: #0cd495;
+    color: black;
+    text-align: center;
+    font-size: 1.1rem;
+    font-family: monospace;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modal-item img {
+    width: 150px;
+    transition: transform 0.3s ease-in-out;
+}
+
+#close-modal-button {
+  margin-top: 15px;
+  padding: 10px 16px;
+  background: #ef8a06;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  
+  
+}
+
+#close-modal-button:hover {
+  opacity: 0.9;
+}
+
+#reduce-motion-button{
+  background: linear-gradient(135deg, #c30bdf, #62045b);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+#modal-text{
+  font-size: 20px;
+  color: white;
+}
